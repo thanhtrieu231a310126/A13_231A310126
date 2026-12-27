@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- NoActionBar vi MainActivity tu khai bao Toolbar lam thanh hanh dong -->
+    <style name="Theme.A13Crud" parent="Theme.AppCompat.Light.NoActionBar" />
+</resources>
